@@ -1,0 +1,12 @@
+# Ignore large video files
+*.mp4
+*.mov
+*.avi
+
+# Ignore Packet Tracer backup/temp files
+*.bak
+*.tmp
+
+# Ignore OS metadata
+Thumbs.db
+.DS_Store
